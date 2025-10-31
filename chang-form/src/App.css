@@ -1,0 +1,30 @@
+body {
+	font-family: cursive, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.container {
+	display: block;
+	width: 50%;
+	margin-left: 25%;
+}
+
+h1 {
+	text-align: center;
+	color: rgb(218, 95, 95);
+}
+
+label {
+	display: block;
+	color: rgb(194, 124, 38);
+}
+
+input {
+	background-color: aliceblue;
+	outline: none;
+	border: none;
+	transition: background-color 0.2s ease;
+}
+/* Highlight when clicked (focused) */
+input:focus {
+	background-color: rgb(95, 166, 230);
+}
